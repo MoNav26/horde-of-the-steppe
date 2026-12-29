@@ -6,10 +6,10 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>(function(){try{if(window.top!==window.self){var r=document.referrer||'';if(!/^https:\/\/(monav26\.github\.io|([a-z0-9-]+\.)?(itch\.io|itch\.zone))(\/|$)/i.test(r)){window.top.location.replace(location.href);}}}catch(e){}})();</script>
 <!-- /MOS-SEC -->
-<!-- Horde of the Steppe v4 — Realistic Sculpted Equine & Warrior Rig (MOUNTED_RIG) -->
+<!-- Horde of the Steppe v5 — Real 3D/2D Mongol Arrows (Bodkin/Whistling/Fire) & Planted Arrows -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Horde of the Steppe — Nomad Cavalry Warfare (v4)</title>
+<title>Horde of the Steppe — Nomad Cavalry Warfare (v5)</title>
 <meta name="description" content="Single-file 3D & 2D Mongol mounted cavalry warfare browser game — ride across 10 steppe biomes against 10 Khagan bosses with composite bow arrow types, Kheshig escort synergies, yurts, and dynamic weather.">
 <meta name="keywords" content="Horde of the Steppe, nomad cavalry game, horse archer game, Mongol steppe game, Three.js, browser game, HTML5 game, single-file game">
 <meta name="theme-color" content="#0b131b">
@@ -2562,23 +2562,23 @@ input[type="range"],.ux-range,.lb-size input{accent-color:var(--jade-hi);}
 <link rel="canonical" href="https://monav26.github.io/horde-of-the-steppe/">
 <meta itemprop="name" content="Horde of the Steppe">
 <meta itemprop="description" content="Single-file 3D & 2D Mongol mounted cavalry warfare browser game — ride across 10 steppe biomes against 10 Khagan bosses with composite bow arrow types, Kheshig escort synergies, yurts, and dynamic weather.">
-<meta itemprop="image" content="https://monav26.github.io/horde-of-the-steppe/og-preview.jpg?v=4">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=4">
-<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png?v=4">
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=4">
+<meta itemprop="image" content="https://monav26.github.io/horde-of-the-steppe/og-preview.jpg?v=5">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=5">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png?v=5">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=5">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mo's Arcade">
 <meta property="og:title" content="Horde of the Steppe">
 <meta property="og:description" content="Single-file 3D & 2D Mongol mounted cavalry warfare browser game — ride across 10 steppe biomes against 10 Khagan bosses with composite bow arrow types, Kheshig escort synergies, yurts, and dynamic weather.">
 <meta property="og:url" content="https://monav26.github.io/horde-of-the-steppe/">
-<meta property="og:image" content="https://monav26.github.io/horde-of-the-steppe/og-preview.jpg?v=4">
-<meta property="og:image:secure_url" content="https://monav26.github.io/horde-of-the-steppe/og-preview.jpg?v=4">
+<meta property="og:image" content="https://monav26.github.io/horde-of-the-steppe/og-preview.jpg?v=5">
+<meta property="og:image:secure_url" content="https://monav26.github.io/horde-of-the-steppe/og-preview.jpg?v=5">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Horde of the Steppe — Action browser game on Mo's Arcade">
-<meta property="og:image" content="https://monav26.github.io/horde-of-the-steppe/og-square.jpg?v=4">
-<meta property="og:image:secure_url" content="https://monav26.github.io/horde-of-the-steppe/og-square.jpg?v=4">
+<meta property="og:image" content="https://monav26.github.io/horde-of-the-steppe/og-square.jpg?v=5">
+<meta property="og:image:secure_url" content="https://monav26.github.io/horde-of-the-steppe/og-square.jpg?v=5">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="600">
 <meta property="og:image:height" content="600">
@@ -2586,7 +2586,7 @@ input[type="range"],.ux-range,.lb-size input{accent-color:var(--jade-hi);}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Horde of the Steppe">
 <meta name="twitter:description" content="Single-file 3D & 2D Mongol mounted cavalry warfare browser game — ride across 10 steppe biomes against 10 Khagan bosses with composite bow arrow types, Kheshig escort synergies, yurts, and dynamic weather.">
-<meta name="twitter:image" content="https://monav26.github.io/horde-of-the-steppe/og-preview.jpg?v=4">
+<meta name="twitter:image" content="https://monav26.github.io/horde-of-the-steppe/og-preview.jpg?v=5">
 <meta name="twitter:image:alt" content="Horde of the Steppe — Action browser game on Mo's Arcade">
 <!-- /MOS-OG -->
 </head>
@@ -2928,9 +2928,14 @@ else if(kind==='throw'||kind==='fire'){this.burst(t,0.24,'bandpass',950,0.9,0.38
 this.thump(t,165,52,0.10,0.32*v,pan);}
 else if(kind==='sharps'){this.burst(t,0.22,'bandpass',1350,0.8,0.52*v,pan,0.65);this.thump(t,210,55,0.13,0.55*v,pan);}
 else if(kind==='fan'){for(let i=0;i<5;i++){this.burst(t+i*0.04,0.09,'bandpass',1850+i*110,1.0,0.30*v,pan,0.25);this.thump(t+i*0.04,220,70,0.07,0.22*v,pan);}}
-else{/* composite bowstring snap + fletch whoosh */
-this.burst(t,far?0.12:0.17,'bandpass',far?1400:1800,0.7,0.44*v,pan,0.35);this.thump(t,200,52,0.09,0.42*v,pan);
-if(!far)this.click(t+0.015,2400,0.022);}},
+else{/* taut composite bowstring twang + high-pitched fletching air whoosh */
+const tw=this.ctx.createOscillator(),tg=this.ctx.createGain();tw.type='triangle';
+tw.frequency.setValueAtTime(far?240:290,t);tw.frequency.exponentialRampToValueAtTime(far?120:138,t+0.11);
+tg.gain.setValueAtTime(0.0001,t);tg.gain.linearRampToValueAtTime((far?0.12:0.20)*v,t+0.004);
+tg.gain.exponentialRampToValueAtTime(0.0008,t+0.12);
+tw.connect(tg);this.out(tg,pan,0.12);tw.start(t);tw.stop(t+0.13);
+this.burst(t+0.01,far?0.09:0.13,'bandpass',far?2000:2500,1.2,0.28*v,pan,0.2);
+if(!far)this.click(t+0.008,3200,0.018);}},
 ricochet(v){if(!this.ctx)return;const t=this.ctx.currentTime,o=this.ctx.createOscillator(),g=this.ctx.createGain();o.type='sine';
 const f0=2600+Math.random()*1400;o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f0*0.35,t+0.28);
 g.gain.setValueAtTime(0.07*(v||1),t);g.gain.exponentialRampToValueAtTime(0.001,t+0.3);o.connect(g);this.out(g,(Math.random()-0.5),0.5);o.start(t);o.stop(t+0.32);},
@@ -3691,20 +3696,24 @@ if(sx<-40||sx>W+40||sy<-40||sy>H+40)return;
 const ang=Math.atan2(this.vel.y,this.vel.x);
 /* Fletched steppe arrow: Bodkin (0), Whistling (1), Fire Arrow (2) */
 ctx.save();ctx.translate(sx,sy);ctx.rotate(ang);ctx.scale(camZoom,camZoom);
+ctx.strokeStyle=this.type===2?'rgba(255,155,60,0.34)':'rgba(255,248,225,0.22)';
+ctx.lineWidth=1.1;ctx.beginPath();ctx.moveTo(-30,0);ctx.lineTo(-18,0);ctx.stroke();
 if(this.type===2){
- ctx.strokeStyle='#4a2c14';ctx.lineWidth=2.2;ctx.beginPath();ctx.moveTo(-14,0);ctx.lineTo(7,0);ctx.stroke();
- ctx.strokeStyle='#f59e0b';ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(-14,0);ctx.lineTo(-17,-3);ctx.moveTo(-14,0);ctx.lineTo(-17,3);ctx.stroke();
- ctx.fillStyle='rgba(255,120,30,0.65)';ctx.beginPath();ctx.arc(8,0,5.2,0,Math.PI*2);ctx.fill();
- ctx.fillStyle='#ffe066';ctx.beginPath();ctx.arc(9,0,2.8,0,Math.PI*2);ctx.fill();
+ ctx.strokeStyle='#5a3418';ctx.lineWidth=2.3;ctx.beginPath();ctx.moveTo(-17,0);ctx.lineTo(8,0);ctx.stroke();
+ ctx.fillStyle='#ff7020';ctx.beginPath();ctx.moveTo(-14,0);ctx.lineTo(-20,-3.6);ctx.lineTo(-16,0);ctx.lineTo(-20,3.6);ctx.closePath();ctx.fill();
+ ctx.fillStyle='rgba(255,112,24,0.68)';ctx.beginPath();ctx.ellipse(9,0,6.2,4.2,0,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle='#ffe066';ctx.beginPath();ctx.arc(10,0,2.7,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle='#3c2818';ctx.beginPath();ctx.moveTo(14,0);ctx.lineTo(8,-2.2);ctx.lineTo(8,2.2);ctx.closePath();ctx.fill();
 }else if(this.type===1){
- ctx.strokeStyle='#d9c398';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-14,0);ctx.lineTo(8,0);ctx.stroke();
- ctx.strokeStyle='rgba(255,220,120,0.55)';ctx.lineWidth=1;ctx.beginPath();ctx.arc(5,0,5.5,-0.9,0.9);ctx.stroke();
- ctx.fillStyle='#e8b644';ctx.beginPath();ctx.arc(7,0,2.6,0,Math.PI*2);ctx.fill();
- ctx.fillStyle='#a32c25';ctx.beginPath();ctx.moveTo(-14,0);ctx.lineTo(-18,-3);ctx.lineTo(-12,0);ctx.lineTo(-18,3);ctx.closePath();ctx.fill();
+ ctx.strokeStyle='#f0e2be';ctx.lineWidth=2.1;ctx.beginPath();ctx.moveTo(-17,0);ctx.lineTo(8,0);ctx.stroke();
+ ctx.strokeStyle='rgba(255,220,120,0.62)';ctx.lineWidth=1.1;ctx.beginPath();ctx.arc(6,0,5.8,-0.9,0.9);ctx.stroke();
+ ctx.fillStyle='#f2c65e';ctx.beginPath();ctx.arc(7.5,0,2.8,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle='#d8dce0';ctx.beginPath();ctx.moveTo(13,0);ctx.lineTo(9,-1.8);ctx.lineTo(9,1.8);ctx.closePath();ctx.fill();
+ ctx.fillStyle='#c83824';ctx.beginPath();ctx.moveTo(-13,0);ctx.lineTo(-20,-3.6);ctx.lineTo(-16,0);ctx.lineTo(-20,3.6);ctx.closePath();ctx.fill();
 }else{
- ctx.strokeStyle=this.team===0?'#e6d5b2':'#d4b4a0';ctx.lineWidth=1.8;ctx.beginPath();ctx.moveTo(-14,0);ctx.lineTo(8,0);ctx.stroke();
- ctx.fillStyle=this.team===0?'#e8eef2':'#ff8a65';ctx.beginPath();ctx.moveTo(11,0);ctx.lineTo(5,-2.6);ctx.lineTo(5,2.6);ctx.closePath();ctx.fill();
- ctx.fillStyle=this.team===0?'#2b5c3b':'#a32c25';ctx.beginPath();ctx.moveTo(-13,0);ctx.lineTo(-18,-2.8);ctx.lineTo(-12,0);ctx.lineTo(-18,2.8);ctx.closePath();ctx.fill();
+ ctx.strokeStyle=this.team===0?'#ecdcb8':'#d9ba9e';ctx.lineWidth=2.0;ctx.beginPath();ctx.moveTo(-17,0);ctx.lineTo(8,0);ctx.stroke();
+ ctx.fillStyle=this.team===0?'#eef4f8':'#ffb494';ctx.beginPath();ctx.moveTo(14,0);ctx.lineTo(6,-2.8);ctx.lineTo(6,2.8);ctx.closePath();ctx.fill();
+ ctx.fillStyle=this.team===0?'#2eb89c':'#e03428';ctx.beginPath();ctx.moveTo(-13,0);ctx.lineTo(-20,-3.4);ctx.lineTo(-16,0);ctx.lineTo(-20,3.4);ctx.closePath();ctx.fill();
 }
 ctx.restore();}}
 function yurtHP(L){const tier=biomeOf(L);return Math.round(1200+L*6+tier*300);}
@@ -4437,11 +4446,11 @@ if(this.isPlayer&&boosts.damage>0)dmgBonus=dmgBonus*1.55+8;
 const p=new Arrow(this.pos.add(aimDir.mul(25)),aimDir.mul(spd).add(this.vel.mul(0.3)),useType,this.team,dmgBonus);
 p.slopeDmg=slopeDamage(this.pos.x,this.pos.y,aimDir.x,aimDir.y);
 if(this.isPlayer)p.dmgScale=0.55;
-p.vHeight=0.10+(1-charge)*0.30;
+p.vHeight=0.42+(1-charge)*0.32;
 if(this.isPlayer){p.maxRange=G.range;p.falloffStart=G.fall;}
 if(useType===2){p.vHeight=2.6+(1-charge)*2.0;p.maxRange=Math.min(p.maxRange,520*FIELD_SCALE);p.falloffStart=Math.min(p.falloffStart,400*FIELD_SCALE);}
 projectiles.push(p);
-P3H=-1;spawnParticle(this.pos.x+aimDir.x*26,this.pos.y+aimDir.y*26,'fire');
+if(useType===2){P3H=12;spawnParticle(this.pos.x+aimDir.x*26,this.pos.y+aimDir.y*26,'fire');}
 this.lastShot=performance.now();
 if(this.isPlayer){p.byPlayer=true;onPlayerShot(this,useType,charge,aimDir);if(this.vel.mag()>0.3)this.vel=this.vel.sub(aimDir.mul(0.10*charge));tutShots++;
 if(isBountyJob()){const heard=(useType===2?900:560)*FIELD_SCALE;
@@ -4611,8 +4620,8 @@ function enemyVol(e){if(!player)return 0;return clamp(1-e.pos.sub(player.pos).ma
 function enemyShot(e,ang,spd,dmgMul,type){
 const dir=new Vec2(Math.cos(ang),Math.sin(ang));
 const p=new Arrow(e.pos.add(dir.mul(25)),dir.mul(spd),type||0,1,Math.max(0,e.damage-10)*dmgMul);
-p.vHeight=type===2?3.2:0.16;if(type===2){p.maxRange=520*FIELD_SCALE;p.falloffStart=400*FIELD_SCALE;}
-projectiles.push(p);P3H=-1;spawnParticle(e.pos.x+dir.x*26,e.pos.y+dir.y*26,'fire');e.lastShot=performance.now();return p;}
+p.vHeight=type===2?3.2:0.46;if(type===2){p.maxRange=520*FIELD_SCALE;p.falloffStart=400*FIELD_SCALE;}
+projectiles.push(p);if(type===2){P3H=12;spawnParticle(e.pos.x+dir.x*26,e.pos.y+dir.y*26,'fire');}e.lastShot=performance.now();return p;}
 function fanBurst(e,n,spread){const h=(n-1)/2;for(let i=0;i<n;i++)enemyShot(e,e.aimAngle+(i-h)*spread,e.arrowSpd*1.05,0.55,0);
 const v=enemyVol(e);if(v>0.05)Snd.gunshot('fan',0.15+v*0.4,clamp((e.pos.x-player.pos.x)/520,-1,1));}
 function dynVolley(e,n){const h=(n-1)/2;for(let i=0;i<n;i++)enemyShot(e,e.aimAngle+(i-h)*0.22,e.arrowSpd*(0.8+Math.random()*0.25),0.7,2);
@@ -7178,12 +7187,10 @@ function rasterizeScene(cx,cy,halfSpan,night,time){
  if(typeof pool!=='undefined'){for(const p of pool){if(!p.a||(p.type!=='fire'&&p.type!=='spark'))continue;
   drawLight(gx(p.x),gy(p.y),(p.type==='fire'?24:14)*sc,255,p.type==='fire'?122:208,p.type==='fire'?40:112,p.type==='fire'?0.7:0.85);}}
  if(typeof projectiles!=='undefined'){for(const p of projectiles){
-  const dyn=p.type===2;
-  drawLight(gx(p.pos.x),gy(p.pos.y),(dyn?28:15)*sc,255,dyn?112:224,dyn?32:144,dyn?0.95:0.65);}}
- const muzzle=r=>{if(!r||r.health<=0)return;const dt=now-(r.lastShot||0);if(dt>=0&&dt<110){const k=1-dt/110;const ang=r.aimAngle||r.angle||0;drawLight(gx(r.pos.x+Math.cos(ang)*22),gy(r.pos.y+Math.sin(ang)*22),34*sc,255,208,112,k*0.95);}};
- if(typeof player!=='undefined'&&player){muzzle(player);if(night&&player.health>0)drawLight(gx(player.pos.x),gy(player.pos.y),48*sc,255,190,104,0.88);}
- if(typeof allies!=='undefined'){for(const a of allies){muzzle(a);if(night&&a.health>0)drawLight(gx(a.pos.x),gy(a.pos.y),38*sc,255,170,80,0.72);}}
- if(typeof enemies!=='undefined'){for(const e of enemies){muzzle(e);if(night&&e.health>0)drawLight(gx(e.pos.x),gy(e.pos.y),36*sc,255,88,40,0.68);}}
+  if(p.type===2)drawLight(gx(p.pos.x),gy(p.pos.y),26*sc,255,112,32,0.90);}}
+ if(typeof player!=='undefined'&&player&&night&&player.health>0)drawLight(gx(player.pos.x),gy(player.pos.y),48*sc,255,190,104,0.88);
+ if(typeof allies!=='undefined'){for(const a of allies){if(night&&a.health>0)drawLight(gx(a.pos.x),gy(a.pos.y),38*sc,255,170,80,0.72);}}
+ if(typeof enemies!=='undefined'){for(const e of enemies){if(night&&e.health>0)drawLight(gx(e.pos.x),gy(e.pos.y),36*sc,255,88,40,0.68);}}
  eCtx.globalCompositeOperation='source-over';
 }
 function update(cx,cy,halfSpan,night,time){
@@ -8926,10 +8933,8 @@ const flashes=[];
 const GUN_H=K*2.05;
 function particle(px,py,type,hpx){
 const x=X(px),z=X(py),g=gY(px,py);
-if(hpx===-1){/* a muzzle flash and its smoke */
-const y=g+GUN_H;glows.spawn(x,y,z,0,0,0,1.3,-0.5,0.07,PC.flash,0.9);
-for(let i=0;i<4;i++)puffs.spawn(x+R(-0.2,0.2),y,z+R(-0.2,0.2),R(-0.8,0.8),R(0.3,1.0),R(-0.8,0.8),R(0.7,1.1),R(2,3.2),R(0.8,1.3),PC.gun,0.42,1.5,-0.3);
-flashes.push({x,y,z,t:0.09});return;}
+if(hpx===-1){/* subtle ember spark only — no gunshot flash or gunsmoke for bows */
+const y=g+GUN_H;glows.spawn(x,y,z,R(-0.5,0.5),R(0.2,0.7),R(-0.5,0.5),0.32,-0.5,0.08,PC.ember,0.65);return;}
 const hy=hpx!=null?g+Math.min(1,hpx/12)*GUN_H+Math.max(0,hpx-12)*S*0.9:null;
 switch(type){
 case'dust':if(rnd()<0.55)puffs.spawn(x+R(-0.4,0.4),g+0.3,z+R(-0.4,0.4),R(-0.6,0.6),R(0.3,0.9),R(-0.6,0.6),R(0.8,1.3),R(1.4,2.2),R(0.5,0.9),dustCol,0.22,1.4,0);break;
@@ -8965,7 +8970,7 @@ window.__outlawSwapGun=function(r){try{
 }catch(e){return false;}};
 window.__outlawGun3D=function(){try{const m=tracked.get(player);return m?{kind:m._gunKind||null,meshOK:!!(m.gun&&m.meshes.includes(m.gun)),inUpper:!!(m.upper&&m.bowRig&&m.bowRig.group.parent===m.upper)}:null;}catch(e){return null;}};
 const sharedMats=new Set([vcMat,smoothVcMat,ghostMat,ghostSmoothMat,torchFlameMat,glowMatF,glowMatH,groundMat]);
-function sharedGeo(g){return g===flatDisc||g===tracerGeo||g===dynGeo||sharedGeoSet.has(g);}
+function sharedGeo(g){return g===flatDisc||sharedGeoSet.has(g);}
 function disposeRoot(root){scene.remove(root);root.traverse(o=>{
 if(o.geometry&&!sharedGeo(o.geometry))o.geometry.dispose();
 if(o.material){const ms=Array.isArray(o.material)?o.material:[o.material];for(const m of ms)if(!sharedMats.has(m))m.dispose();}});}
@@ -9167,35 +9172,93 @@ function syncProp(p){const m=track(p,pp=>{const root=new T.Group();const ms=mesh
 const sc=pp.type==='tree'?1.0:K*0.9;ms.scale.setScalar(sc);ms.rotation.y=pp.seed;root.add(ms);scene.add(root);return{root,kind:'prop'};});
 m.root.position.set(X(p.x),gY(p.x,p.y),X(p.y));}
 
-/* ---------- shots in flight ---------- */
-const tracerGeo=new T.BoxGeometry(0.12,0.12,1.9);
-const tracerOutlineGeo=new T.BoxGeometry(0.19,0.19,2.0);
-const tracerOutlineMat=new T.MeshBasicMaterial({color:0x1b1108,fog:false});
-const tracerMat=[new T.MeshBasicMaterial({color:new T.Color(6.5,5.2,2.1),fog:false}),new T.MeshBasicMaterial({color:new T.Color(7.2,2.8,1.1),fog:false})];
-sharedMats.add(tracerMat[0]);sharedMats.add(tracerMat[1]);sharedMats.add(tracerOutlineMat);
+/* ---------- arrows in flight (real sculpted 3D Mongol arrows: Bodkin / Whistling / Fire) ---------- */
 const tracerPool={};
-const dynGeo=merge([part(cyl(0.11,0.11,0.6,8),'#b8321e',0,0,0,0,0,Math.PI/2),part(cyl(0.115,0.115,0.08,8),'#5a4326',0,0,0,0,0,Math.PI/2),part(G.box,'#e8d5a0',0.38,0.08,0,0,0,0.5,0.15,0.02,0.02)]);
-function makeShot3(p){const root=new T.Group();root.rotation.order='YXZ';
-if(p.type===2){const ms=mesh(dynGeo,vcMat,true,false);ms.scale.setScalar(K*0.9);root.add(ms);
-const sp=new T.Sprite(glowMatF);sp.scale.set(1.4,1.4,1);sp.position.set(0.55,0.15,0);root.add(sp);root.userData.spark=sp;}
-else{const out=new T.Mesh(tracerOutlineGeo,tracerOutlineMat);const ms=new T.Mesh(tracerGeo,tracerMat[p.team===0?0:1]);root.add(out);root.add(ms);}
-scene.add(root);return{root,kind:'shot'};}
-function shotY(p){const g=gY(p.pos.x,p.pos.y);const h=Math.max(0,p.height);return g+Math.min(1,h/12)*GUN_H+Math.max(0,h-12)*S*0.9;}
-function syncShot(p,now){const m=track(p,makeShot3);
-m.root.position.set(X(p.pos.x),shotY(p),X(p.pos.y));
-if(p.type===2){m.root.rotation.set(0,0,0,'XYZ');m.root.rotateY(-Math.atan2(p.vel.y,p.vel.x));m.root.rotateZ(p.traveled*0.08);
-const sp=m.root.userData.spark;const f=0.7+0.3*Math.sin(now*0.05);sp.scale.set(1.4*f,1.4*f,1);}
-else{m.root.rotation.set(0,Math.atan2(p.vel.x,p.vel.y),0,'YXZ');
-const vh=Math.atan2(-(p.vHeight||0)*S*0.9,Math.hypot(p.vel.x,p.vel.y)*S);m.root.rotation.x=vh;}}
+const arrowStreakGeo=new T.BoxGeometry(0.028,0.028,1.55);
+const arrowStreakMat=new T.MeshBasicMaterial({color:0xfff6dc,transparent:true,opacity:0.28,depthWrite:false,fog:false});
+const whistleRingGeo=new T.TorusGeometry(0.18,0.022,4,12);
+const whistleRingMat=new T.MeshBasicMaterial({color:0xf2c65e,transparent:true,opacity:0.52,depthWrite:false,fog:false});
+sharedGeoSet.add(arrowStreakGeo);sharedGeoSet.add(whistleRingGeo);
+sharedMats.add(arrowStreakMat);sharedMats.add(whistleRingMat);
 
-/* ---------- marks on the ground: spent shots and blood ---------- */
+function flightArrowGeo(type,team){
+  return cached('flArr5|'+type+'|'+team,()=>{
+    const shaft=type===2?'#6a4220':(type===1?'#f0e2be':(team===0?'#ecdcb8':'#d9ba9e'));
+    const fCol=type===2?'#ff7020':(type===1?'#c83824':(team===0?'#2eb89c':'#e03428'));
+    const tipCol=type===2?'#3a281c':(type===1?'#f2c65e':(team===0?'#eef4f8':'#ffb494'));
+    const gs=[
+      // Tapered wooden arrow shaft pointing nose-first along +z
+      solidPart(cyl(0.036,0.032,2.15,7),shaft,0,0,-0.02,Math.PI/2,0,0),
+      // 3-vane swept feather fletching at rear nock
+      solidPart(G.box,fCol,0,0.095,-0.88,0.18,0,0,0.022,0.16,0.44),
+      solidPart(G.box,fCol,0.082,-0.048,-0.88,-0.09,0,-2.094,0.022,0.16,0.44),
+      solidPart(G.box,fCol,-0.082,-0.048,-0.88,-0.09,0,2.094,0.022,0.16,0.44),
+      // Rear horn nock
+      solidPart(cyl(0.028,0.036,0.09,6),'#f2e8d2',0,0,-1.12,Math.PI/2,0,0),
+    ];
+    if(type===2){
+      // Oil-soaked burning pitch wrap + dark iron broadhead tip
+      gs.push(
+        solidPart(G.sph,'#ff6a18',0,0,0.98,0,0,0,0.105,0.105,0.17,'#cc3010'),
+        solidPart(G.cone4,tipCol,0,0,1.20,Math.PI/2,0,0,0.08,0.28,0.048)
+      );
+    }else if(type===1){
+      // Gilded perforated whistling bulb head + steel needle point
+      gs.push(
+        solidPart(G.sph10,'#f2c65e',0,0,0.98,0,0,0,0.10,0.10,0.135,'#b88824'),
+        solidPart(G.cone4,'#eef2f6',0,0,1.21,Math.PI/2,0,0,0.068,0.24,0.044)
+      );
+    }else{
+      // Sharp 4-sided steel bodkin broadhead
+      gs.push(solidPart(G.cone4,tipCol,0,0,1.16,Math.PI/2,0,0,0.092,0.38,0.048));
+    }
+    return mergeSmooth(gs);
+  });
+}
+
+function makeShot3(p){
+  const root=new T.Group();root.rotation.order='YXZ';
+  const ms=mesh(flightArrowGeo(p.type,p.team),smoothVcMat,true,false);
+  ms.scale.setScalar(1.0);
+  root.add(ms);
+  if(p.type===2){
+    const sp=new T.Sprite(glowMatF);sp.scale.set(1.25,1.25,1);sp.position.set(0,0,1.02);root.add(sp);root.userData.spark=sp;
+  }else if(p.type===1){
+    const rng=new T.Mesh(whistleRingGeo,whistleRingMat);rng.position.set(0,0,0.96);root.add(rng);
+  }
+  // Subtle translucent air slipstream behind fletching (NOT a bullet block)
+  const str=new T.Mesh(arrowStreakGeo,arrowStreakMat);str.position.set(0,0,-1.85);root.add(str);
+  scene.add(root);return{root,kind:'shot'};
+}
+
+function shotY(p){const g=gY(p.pos.x,p.pos.y);const h=Math.max(0,p.height);return g+Math.min(1,h/12)*GUN_H+Math.max(0,h-12)*S*0.9;}
+function syncShot(p,now){
+  const m=track(p,makeShot3);
+  m.root.position.set(X(p.pos.x),shotY(p),X(p.pos.y));
+  // ALL arrow types (Bodkin, Whistling & Fire) fly nose-first along velocity & parabolic arc!
+  m.root.rotation.set(0,Math.atan2(p.vel.x,p.vel.y),0,'YXZ');
+  const vh=Math.atan2(-(p.vHeight||0)*S*0.9,Math.hypot(p.vel.x,p.vel.y)*S);
+  m.root.rotation.x=vh;
+  if(p.type===2&&m.root.userData.spark){
+    const f=0.78+0.26*Math.sin(now*0.055+p.pos.x*0.05);
+    m.root.userData.spark.scale.set(1.25*f,1.25*f,1);
+  }
+}
+
+/* ---------- marks on the ground: planted arrows in the turf & blood ---------- */
 const markGeo=new T.CircleGeometry(1,8);markGeo.rotateX(-Math.PI/2);
-const holeMesh=new T.InstancedMesh(markGeo,new T.MeshBasicMaterial({color:'#1c140e',transparent:true,opacity:0.38,depthWrite:false}),160);
+const stuckArrowGeo=mergeSmooth([
+  solidPart(cyl(0.032,0.026,1.55,6),'#d6c096',0,0.72,0,0,0,0),
+  solidPart(G.box,'#c83824',0,1.38,0,0,0,0,0.022,0.28,0.14),
+  solidPart(G.box,'#f2c65e',0,1.38,0,0,Math.PI/2,0,0.022,0.28,0.14),
+]);
+sharedGeoSet.add(stuckArrowGeo);
+const holeMesh=new T.InstancedMesh(stuckArrowGeo,smoothVcMat,160);
 const bloodMesh=new T.InstancedMesh(markGeo,new T.MeshBasicMaterial({color:'#4a0e0c',transparent:true,opacity:0.55,depthWrite:false}),90);
-holeMesh.frustumCulled=false;bloodMesh.frustumCulled=false;holeMesh.renderOrder=1;bloodMesh.renderOrder=1;scene.add(holeMesh,bloodMesh);
+holeMesh.frustumCulled=false;bloodMesh.frustumCulled=false;holeMesh.castShadow=false;holeMesh.receiveShadow=true;bloodMesh.renderOrder=1;scene.add(holeMesh,bloodMesh);
 function syncMarks(){let n=0;
 for(const s of stuckArrows){if(n>=160)break;const f=Math.min(1,s.life/200);
-_m.compose(_v.set(X(s.x),gY(s.x,s.y)+0.05,X(s.y)),_q.setFromEuler(_e.set(0,-s.ang,0)),_s.set(0.32*f,1,0.18*f));holeMesh.setMatrixAt(n++,_m);}
+_m.compose(_v.set(X(s.x),gY(s.x,s.y)+0.02,X(s.y)),_q.setFromEuler(_e.set(-0.68,Math.PI/2-s.ang,0,'YXZ')),_s.set(f,f,f));holeMesh.setMatrixAt(n++,_m);}
 holeMesh.count=n;holeMesh.instanceMatrix.needsUpdate=true;n=0;
 for(const b of bloodDecals){if(n>=90)break;const f=Math.min(1,b.life/300);const r=b.r*S*1.4*f;
 _m.compose(_v.set(X(b.x),gY(b.x,b.y)+0.06,X(b.y)),_q.setFromEuler(_e.set(0,b.seed,0)),_s.set(r,1,r*0.75));bloodMesh.setMatrixAt(n++,_m);}
@@ -9733,10 +9796,12 @@ ctx.stroke();}}
 function drawStuckArrows(){
 for(const s of stuckArrows){const sx=toSX(s.x),sy=toSY(s.y);
 if(sx<-20||sx>W+20||sy<-20||sy>H+20)continue;
-ctx.save();ctx.translate(sx,sy);ctx.scale(camZoom,camZoom);
-ctx.globalAlpha=Math.min(1,s.life/200)*0.42;
-ctx.fillStyle=s.type===2?'rgba(34,26,18,0.9)':'rgba(78,64,48,0.9)';
-ctx.beginPath();ctx.ellipse(0,0,3.4,1.9,s.ang,0,Math.PI*2);ctx.fill();
+ctx.save();ctx.translate(sx,sy);ctx.rotate(s.ang);ctx.scale(camZoom,camZoom);
+ctx.globalAlpha=Math.min(1,s.life/200)*0.78;
+ctx.strokeStyle='rgba(0,0,0,0.28)';ctx.lineWidth=1.8;ctx.beginPath();ctx.moveTo(0,1.5);ctx.lineTo(-9,3.2);ctx.stroke();
+ctx.strokeStyle='#b89e72';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(-10,-3.5);ctx.stroke();
+ctx.fillStyle=s.type===2?'#ff7020':(s.type===1?'#f2c65e':'#c83824');
+ctx.beginPath();ctx.moveTo(-8,-2.8);ctx.lineTo(-12,-5.6);ctx.lineTo(-10,-3.5);ctx.lineTo(-13,-2.0);ctx.closePath();ctx.fill();
 ctx.restore();}
 ctx.globalAlpha=1;}
 function drawBloodDecals(){
